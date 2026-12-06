@@ -1,0 +1,29 @@
+# ===== 虚拟环境 =====
+venv/
+.venv/
+env/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== pytest 缓存 =====
+.pytest_cache/
+
+# ===== IDE 配置 =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 运行生成物（报告 / 日志）=====
+report/
+logs/
+*.log
+
+# ===== 敏感数据（含 token、账号等，不提交）=====
+extract.yaml
+data/login_data.csv
+data/vehicleNo.csv
+data/*.xls
+data/*.xlsx
